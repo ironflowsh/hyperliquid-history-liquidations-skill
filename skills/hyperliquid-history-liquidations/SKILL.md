@@ -59,4 +59,4 @@ Parameters and shapes: [references/liquidations.md](references/liquidations.md).
 - Pages: `limit` up to 1000, then `cursor=pagination.next_cursor`.
 - Read the `X-Ironflow-Notice` header or the `notice` field and tell the user. It says when a window was cut to the key's history.
 - On a 429, wait for `Retry-After`.
-- MCP clients can use the same data at `https://mcp.ironflow.sh/data` (read-only data tools such as `get_liquidations`, `get_liquidation_map`, `get_candles`, `get_fills`, `get_funding_rates`, `get_open_interest`, `get_user_summary`, `run_query`). `https://mcp.ironflow.sh/mcp` has the same tools plus liquidation alerts.
+- MCP clients can use the same data at `https://mcp.ironflow.sh/data` (read-only data tools such as `get_liquidations`, `get_liquidation_map`, `get_candles`, `get_fills`, `get_funding_rates`, `get_open_interest`, `get_user_summary`, `run_query`).
