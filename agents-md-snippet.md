@@ -10,6 +10,6 @@
   - `GET /v1/liquidations/stream` (SSE)
   - `GET /v1/query?sql=...` (read-only ClickHouse over `hl.*`)
 - Paging: `limit` up to 1000, then `cursor=pagination.next_cursor`. Times: Unix ms, ISO 8601 or relative (`-7d`). On a 429, wait `Retry-After`. Pass on any `notice` field or `X-Ironflow-Notice` header.
-- Keyless: 30 requests a minute, 100 credits a day, 24 hours of history. A free key (`Authorization: Bearer if_...`, https://ironflow.sh/key) gives 60 a minute, 1,000 credits a day (3,000 a month) and 14 days. Free Parquet files since May 2025 (new files 90 days delayed, no wallet columns): https://huggingface.co/ironflow
+- Keyless: 30 requests a minute, 100 credits a day, 24 hours of history. Paid plans raise the limits: https://ironflow.sh/pricing. Free Parquet files since May 2025 (new files 90 days delayed, no wallet columns): https://huggingface.co/ironflow
 - A liquidation row's `side` is the liquidated wallet's closing fill: `sell` is a liquidated long.
-- MCP: the `ironflow-hyperliquid` plugin includes Ironflow's read-only data tools. Spec: https://api.ironflow.sh/openapi.yaml
+- MCP: the `ironflow-hyperliquid` plugin includes Ironflow's read-only data tools.

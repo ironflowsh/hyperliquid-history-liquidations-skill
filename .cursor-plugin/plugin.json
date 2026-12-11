@@ -1,7 +1,7 @@
 {
   "name": "ironflow-hyperliquid",
-  "version": "0.2.0",
-  "description": "Hyperliquid history, liquidations, the liquidation map, wallet history, funding, open interest and SQL: an Agent Skill plus Ironflow's hosted MCP server. No key needed, a free key raises the limits.",
+  "version": "0.2.2",
+  "description": "Hyperliquid history, liquidations, the liquidation map, wallet history, funding, open interest and SQL: an Agent Skill plus Ironflow's hosted MCP server. No key needed.",
   "author": {
     "name": "Ironflow",
     "email": "hello@ironflow.sh"
@@ -14,9 +14,7 @@
     "hyperliquid-api",
     "hyperliquid-data",
     "hyperliquid-mcp",
-    "liquidations",
-    "backtesting",
-    "trading-bot"
+    "liquidations"
   ],
   "logo": "assets/icon.png"
 }
